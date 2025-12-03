@@ -1,0 +1,485 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{00930313-ABF4-4052-8001-2B7E6F63A181}|..\\ProductionCalculatorTests\\ProductionCalculatorTests.csproj|c:\\users\\oli\\desktop\\\u0443\u043F 4 \u043A\u0443\u0440\u0441\\\u0432\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\productioncalculatortests\\productioncalculatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u0418\u0442\u043E\u0433\\ProductionCalculatorTests\\ProductionCalculatorTests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|c:\\users\\oli\\desktop\\\u0443\u043F 4 \u043A\u0443\u0440\u0441\\\u0432\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\mozaika\\productioncalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|solutionrelative:productioncalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|c:\\users\\oli\\desktop\\\u0443\u043F 4 \u043A\u0443\u0440\u0441\\\u0432\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\mozaika\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|solutionrelative:user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|c:\\users\\oli\\desktop\\\u0443\u043F 4 \u043A\u0443\u0440\u0441\\\u0432\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\mozaika\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|solutionrelative:databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|c:\\users\\oli\\desktop\\\u0443\u043F 4 \u043A\u0443\u0440\u0441\\\u0432\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\mozaika\\mozaika.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|solutionrelative:mozaika.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|c:\\users\\oli\\desktop\\\u0443\u043F 4 \u043A\u0443\u0440\u0441\\\u0432\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\mozaika\\calculationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|solutionrelative:calculationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|c:\\users\\oli\\desktop\\\u0443\u043F 4 \u043A\u0443\u0440\u0441\\\u0432\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\mozaika\\calculationform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|solutionrelative:calculationform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\calculationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|solutionrelative:calculationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|c:\\users\\oli\\desktop\\\u0443\u043F 4 \u043A\u0443\u0440\u0441\\\u0432\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\mozaika\\suppliersform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|solutionrelative:suppliersform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|c:\\users\\oli\\desktop\\\u0443\u043F 4 \u043A\u0443\u0440\u0441\\\u0432\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\mozaika\\suppliersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|solutionrelative:suppliersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|c:\\users\\oli\\desktop\\\u0443\u043F 4 \u043A\u0443\u0440\u0441\\\u0432\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\mozaika\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|solutionrelative:mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|c:\\users\\oli\\desktop\\\u0443\u043F 4 \u043A\u0443\u0440\u0441\\\u0432\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\mozaika\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\suppliersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|solutionrelative:suppliersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|c:\\users\\oli\\desktop\\\u0443\u043F 4 \u043A\u0443\u0440\u0441\\\u0432\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\mozaika\\materialsupplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|solutionrelative:materialsupplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|c:\\users\\oli\\desktop\\\u0443\u043F 4 \u043A\u0443\u0440\u0441\\\u0432\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\mozaika\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|solutionrelative:supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|c:\\users\\oli\\desktop\\\u0443\u043F 4 \u043A\u0443\u0440\u0441\\\u0432\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\mozaika\\usersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|solutionrelative:usersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|c:\\users\\oli\\desktop\\\u0443\u043F 4 \u043A\u0443\u0440\u0441\\\u0432\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\mozaika\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\usersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|solutionrelative:usersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|c:\\users\\oli\\desktop\\\u0443\u043F 4 \u043A\u0443\u0440\u0441\\\u0432\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\mozaika\\materialeditform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|solutionrelative:materialeditform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|c:\\users\\oli\\desktop\\\u0443\u043F 4 \u043A\u0443\u0440\u0441\\\u0432\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\mozaika\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|c:\\users\\oli\\desktop\\\u0443\u043F 4 \u043A\u0443\u0440\u0441\\\u0432\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\mozaika\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|solutionrelative:loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|c:\\users\\oli\\desktop\\\u0443\u043F 4 \u043A\u0443\u0440\u0441\\\u0432\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\mozaika\\usersform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|solutionrelative:usersform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|c:\\users\\oli\\desktop\\\u0443\u043F 4 \u043A\u0443\u0440\u0441\\\u0432\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\mozaika\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|solutionrelative:employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\materialeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|solutionrelative:materialeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|c:\\users\\oli\\desktop\\\u0443\u043F 4 \u043A\u0443\u0440\u0441\\\u0432\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\mozaika\\materialeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|solutionrelative:materialeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|c:\\users\\oli\\desktop\\\u0443\u043F 4 \u043A\u0443\u0440\u0441\\\u0432\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\mozaika\\material.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}|Mozaika.csproj|solutionrelative:material.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductionCalculatorTests.cs",
+              "DocumentMoniker": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\ProductionCalculatorTests\\ProductionCalculatorTests.cs",
+              "RelativeDocumentMoniker": "..\\ProductionCalculatorTests\\ProductionCalculatorTests.cs",
+              "ToolTip": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\ProductionCalculatorTests\\ProductionCalculatorTests.cs",
+              "RelativeToolTip": "..\\ProductionCalculatorTests\\ProductionCalculatorTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T08:56:22.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Mozaika.csproj",
+              "DocumentMoniker": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\Mozaika.csproj",
+              "RelativeDocumentMoniker": "Mozaika.csproj",
+              "ToolTip": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\Mozaika.csproj",
+              "RelativeToolTip": "Mozaika.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-03T07:31:49.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductionCalculatorTests.csproj",
+              "DocumentMoniker": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u0418\u0442\u043E\u0433\\ProductionCalculatorTests\\ProductionCalculatorTests.csproj",
+              "RelativeDocumentMoniker": "..\\..\\\u0418\u0442\u043E\u0433\\ProductionCalculatorTests\\ProductionCalculatorTests.csproj",
+              "ToolTip": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u0418\u0442\u043E\u0433\\ProductionCalculatorTests\\ProductionCalculatorTests.csproj",
+              "RelativeToolTip": "..\\..\\\u0418\u0442\u043E\u0433\\ProductionCalculatorTests\\ProductionCalculatorTests.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-03T07:31:42.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductionCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\ProductionCalculator.cs",
+              "RelativeDocumentMoniker": "ProductionCalculator.cs",
+              "ToolTip": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\ProductionCalculator.cs",
+              "RelativeToolTip": "ProductionCalculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T11:25:15.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CalculationForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\CalculationForm.Designer.cs",
+              "RelativeDocumentMoniker": "CalculationForm.Designer.cs",
+              "ToolTip": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\CalculationForm.Designer.cs",
+              "RelativeToolTip": "CalculationForm.Designer.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAYwIwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T11:28:44.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CalculationForm.cs",
+              "DocumentMoniker": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\CalculationForm.cs",
+              "RelativeDocumentMoniker": "CalculationForm.cs",
+              "ToolTip": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\CalculationForm.cs",
+              "RelativeToolTip": "CalculationForm.cs",
+              "ViewState": "AgIAAKYAAAAAAAAAAAAkwL8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T11:24:48.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CalculationForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\CalculationForm.cs",
+              "RelativeDocumentMoniker": "CalculationForm.cs",
+              "ToolTip": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u0418\u0442\u043E\u0433\\Mozaika\\CalculationForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "..\\..\\\u0418\u0442\u043E\u0433\\Mozaika\\CalculationForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T11:24:44.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SuppliersForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\SuppliersForm.Designer.cs",
+              "RelativeDocumentMoniker": "SuppliersForm.Designer.cs",
+              "ToolTip": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\SuppliersForm.Designer.cs",
+              "RelativeToolTip": "SuppliersForm.Designer.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAAAFIAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T11:24:11.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SuppliersForm.cs",
+              "DocumentMoniker": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\SuppliersForm.cs",
+              "RelativeDocumentMoniker": "SuppliersForm.cs",
+              "ToolTip": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\SuppliersForm.cs",
+              "RelativeToolTip": "SuppliersForm.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAmwE0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T11:23:55.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SuppliersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\SuppliersForm.cs",
+              "RelativeDocumentMoniker": "SuppliersForm.cs",
+              "ToolTip": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u0418\u0442\u043E\u0433\\Mozaika\\SuppliersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "..\\..\\\u0418\u0442\u043E\u0433\\Mozaika\\SuppliersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T11:23:52.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MaterialSupplier.cs",
+              "DocumentMoniker": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\MaterialSupplier.cs",
+              "RelativeDocumentMoniker": "MaterialSupplier.cs",
+              "ToolTip": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\MaterialSupplier.cs",
+              "RelativeToolTip": "MaterialSupplier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T11:23:06.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Supplier.cs",
+              "DocumentMoniker": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\Supplier.cs",
+              "RelativeDocumentMoniker": "Supplier.cs",
+              "ToolTip": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\Supplier.cs",
+              "RelativeToolTip": "Supplier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T11:22:42.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "UsersForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\UsersForm.Designer.cs",
+              "RelativeDocumentMoniker": "UsersForm.Designer.cs",
+              "ToolTip": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\UsersForm.Designer.cs",
+              "RelativeToolTip": "UsersForm.Designer.cs",
+              "ViewState": "AgIAACgBAAAAAAAAAAAswEMBAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T09:59:01.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UsersForm.cs",
+              "DocumentMoniker": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\UsersForm.cs",
+              "RelativeDocumentMoniker": "UsersForm.cs",
+              "ToolTip": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\UsersForm.cs",
+              "RelativeToolTip": "UsersForm.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAtwCkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T09:49:30.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UsersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\UsersForm.cs",
+              "RelativeDocumentMoniker": "UsersForm.cs",
+              "ToolTip": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u0418\u0442\u043E\u0433\\Mozaika\\UsersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "..\\..\\\u0418\u0442\u043E\u0433\\Mozaika\\UsersForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T09:49:23.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\Employee.cs",
+              "RelativeDocumentMoniker": "Employee.cs",
+              "ToolTip": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\Employee.cs",
+              "RelativeToolTip": "Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T09:48:20.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "LoginForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\LoginForm.Designer.cs",
+              "RelativeDocumentMoniker": "LoginForm.Designer.cs",
+              "ToolTip": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\LoginForm.Designer.cs",
+              "RelativeToolTip": "LoginForm.Designer.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAowDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T09:45:31.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\LoginForm.cs",
+              "RelativeDocumentMoniker": "LoginForm.cs",
+              "ToolTip": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\LoginForm.cs",
+              "RelativeToolTip": "LoginForm.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA5wBYAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T09:45:20.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\LoginForm.cs",
+              "RelativeDocumentMoniker": "LoginForm.cs",
+              "ToolTip": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u0418\u0442\u043E\u0433\\Mozaika\\LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "..\\..\\\u0418\u0442\u043E\u0433\\Mozaika\\LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T09:45:08.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\User.cs",
+              "RelativeDocumentMoniker": "User.cs",
+              "ToolTip": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\User.cs",
+              "RelativeToolTip": "User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T09:22:22.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "MainForm.Designer.cs",
+              "ToolTip": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\MainForm.Designer.cs",
+              "RelativeToolTip": "MainForm.Designer.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwAUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T08:37:41.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\MainForm.cs",
+              "RelativeToolTip": "MainForm.cs",
+              "ViewState": "AgIAADIBAAAAAAAAAAAcwD4BAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T07:23:22.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MaterialEditForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\MaterialEditForm.Designer.cs",
+              "RelativeDocumentMoniker": "MaterialEditForm.Designer.cs",
+              "ToolTip": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\MaterialEditForm.Designer.cs",
+              "RelativeToolTip": "MaterialEditForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T08:37:01.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "MaterialEditForm.cs",
+              "DocumentMoniker": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\MaterialEditForm.cs",
+              "RelativeDocumentMoniker": "MaterialEditForm.cs",
+              "ToolTip": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\MaterialEditForm.cs",
+              "RelativeToolTip": "MaterialEditForm.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAIwLgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T07:24:01.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Material.cs",
+              "DocumentMoniker": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\Material.cs",
+              "RelativeDocumentMoniker": "Material.cs",
+              "ToolTip": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\Material.cs",
+              "RelativeToolTip": "Material.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwAwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T07:21:51.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "DatabaseHelper.cs",
+              "ToolTip": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\DatabaseHelper.cs",
+              "RelativeToolTip": "DatabaseHelper.cs",
+              "ViewState": "AgIAAFIBAAAAAAAAAAAwwF4BAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T07:22:41.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAmwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T07:24:12.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u0418\u0442\u043E\u0433\\Mozaika\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "..\\..\\\u0418\u0442\u043E\u0433\\Mozaika\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T07:23:05.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "MaterialEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u044B\\Mozaika\\MaterialEditForm.cs",
+              "RelativeDocumentMoniker": "MaterialEditForm.cs",
+              "ToolTip": "C:\\Users\\oli\\Desktop\\\u0423\u041F 4 \u043A\u0443\u0440\u0441\\\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u0435\\\u0418\u0442\u043E\u0433\\Mozaika\\MaterialEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "..\\..\\\u0418\u0442\u043E\u0433\\Mozaika\\MaterialEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T07:23:58.529Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mozaika", "Mozaika.csproj", "{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductionCalculatorTests", "..\ProductionCalculatorTests\ProductionCalculatorTests.csproj", "{00930313-ABF4-4052-8001-2B7E6F63A181}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6FF0261A-70F6-4E4C-BD5E-BB68FD1FC32A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{00930313-ABF4-4052-8001-2B7E6F63A181}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{00930313-ABF4-4052-8001-2B7E6F63A181}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{00930313-ABF4-4052-8001-2B7E6F63A181}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{00930313-ABF4-4052-8001-2B7E6F63A181}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F2DF75FA-7988-4CF8-8F7E-E0CD3D9BA196}
+	EndGlobalSection
+EndGlobal
